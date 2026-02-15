@@ -1,0 +1,14 @@
+# Python virtual environment
+Lib/
+venv/
+__pycache__/
+*.pyc
+
+# VS Code / system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python packaging
+*.egg-info/
+*.egg
